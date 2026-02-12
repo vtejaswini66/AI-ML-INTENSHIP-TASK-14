@@ -31,7 +31,6 @@ Breast Cancer Dataset (from Scikit-learn)
 ## Output Files
 
 -   model_comparison.png (Performance Chart)
--   best_model.pkl (Saved Best Model)
 
 ## How to Run
 
